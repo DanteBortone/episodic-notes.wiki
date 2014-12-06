@@ -1,6 +1,11 @@
-* How would you make notes that link back to the word on the page of a pdf, the cell of a spreadsheet or the frame of a movie?
-* How would you keep these notes linked to your files even if you move or rename them?
-* And finally, how would you store all of these notes in one place in a personal wiki?
 
-Episodic Notes was made to answer these questions.
+* Create notes that can link to your files anywhere:
+    -The word on the page of a pdf 
+    -The cell of a spreadsheet
+    -The frame of a movie...
+
+* Keep these notes linked to your files even if you move or rename them.
+* Custom topics automatically create hyperlinks across your notes.
+
+Episodic Notes was made to satisfy these needs with the structure of an outline and the flexibility of a personal wiki.
 
