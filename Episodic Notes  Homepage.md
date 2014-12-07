@@ -1,3 +1,6 @@
+***
+
+***
 
 Make notes that link to:    
 * The word on the page of a pdf    
@@ -7,3 +10,4 @@ Make notes that link to:
 * The frame of a movie    
 
 Episodic Notes organizes these links with both the structure of an outline and the flexibility of a personal wiki.
+
