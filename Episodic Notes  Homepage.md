@@ -5,5 +5,4 @@
     + The URL of a website
     + The frame of a movie
 
-Episodic Notes was made to satisfy these needs with the structure of an outline and the flexibility of a personal wiki.
-
+Episodic Notes can organize these links with both the structure of an outline and the flexibility of a personal wiki.
