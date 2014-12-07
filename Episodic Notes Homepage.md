@@ -6,5 +6,5 @@ Make notes that link to:
 * The URL of a website    
 * The frame of a movie    
 
-Episodic Notes organizes these links with both the structure of an outline and the flexibility of a personal wiki.
+Episodic Notes organizes these links with the structure of an outline and the flexibility of a personal wiki.
 
