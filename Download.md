@@ -1,4 +1,4 @@
-#Download
+**Download**
 
 The download contains a zipped folder ”Episodic Notes".  This folder has two programs in it.  The main program is "Episodic Notes". The second is a helper app "ScriptTaker" that will listen for the keyboard shortcut in the background. Place this unzipped folder and it's contents in your applications folder.
 
