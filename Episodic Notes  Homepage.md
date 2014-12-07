@@ -1,4 +1,4 @@
-* Create notes that can link to:    
+Create notes that can link to:    
     + The word on the page of a pdf    
     + The cell of a spreadsheet    
     + The slide of a powerpoint
