@@ -1,5 +1,5 @@
 
-Make notes that can link to:    
+Make notes that link to:    
 * The word on the page of a pdf    
 * The cell of a spreadsheet    
 * The slide of a powerpoint    
