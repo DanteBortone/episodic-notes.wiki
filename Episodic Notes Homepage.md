@@ -1,6 +1,3 @@
-***
-##Episodic Notes
-***
 
 Make notes that link to:    
 * The word on the page of a pdf    
