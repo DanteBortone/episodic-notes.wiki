@@ -1,6 +1,6 @@
 Make notes that connect back...
 
-![](episodic-notes/Images/Episodic promo.jpg)
+![](https://github.com/github/episodic-notes/Images/Episodic promo.jpg)
 
 Episodic Notes organizes these links with the structure of an outline and the flexibility of a personal wiki.
 
